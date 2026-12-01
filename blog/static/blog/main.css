@@ -574,3 +574,227 @@ body {
     background-color: #2d2942 !important;
     color: #ffffff !important;
 }
+
+/* =========================================
+   RESPONSIVE STYLES (MOBILE)
+   ========================================= */
+
+@media (max-width: 768px) {
+    /* Eliminate double container padding and excessive top margin */
+    main.container {
+        margin-top: 1.5rem !important;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .routines-container {
+        margin-top: 0 !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    /* Home Page */
+    .profile-image {
+        width: 140px;
+        height: 140px;
+    }
+
+    .bio-text {
+        font-size: 0.98rem;
+        line-height: 1.65;
+    }
+
+    .btn-custom-outline {
+        padding: 0.45rem 1rem !important;
+        font-size: 0.9rem;
+    }
+
+    .circular-progress-container {
+        gap: 1.75rem 2rem;
+    }
+
+    .circular-progress {
+        width: 96px;
+        height: 96px;
+    }
+
+    .circular-progress::before {
+        width: 74px;
+        height: 74px;
+    }
+
+    .progress-value {
+        font-size: 1.15rem;
+    }
+
+    .skill-title {
+        font-size: 0.95rem;
+    }
+
+    /* Routines Page */
+    .notebook-wrapper {
+        padding: 16px 12px;
+        margin-bottom: 24px;
+    }
+
+    .routines-description {
+        font-size: 0.92rem;
+    }
+
+    .routine-add-form {
+        flex-direction: column;
+    }
+
+    .btn-add-routine {
+        width: 100%;
+    }
+
+    .routine-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 16px;
+        gap: 12px;
+    }
+
+    .routine-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .routine-info .routine-title {
+        font-size: 1.1rem;
+    }
+
+    .routine-info .routine-stats {
+        font-size: 0.82rem;
+        margin-top: 4px;
+    }
+
+    .routine-actions {
+        width: 100%;
+        gap: 0.6rem;
+        padding-top: 10px;
+        border-top: 1px solid #2d2942;
+    }
+
+    .routine-streak-box {
+        margin-right: auto;
+        text-align: left;
+    }
+
+    .routine-streak {
+        font-size: 1.05rem;
+        white-space: nowrap;
+    }
+
+    .btn-check-routine,
+    .btn-delete-routine {
+        width: 38px;
+        height: 38px;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+    }
+
+    /* Task Detail Header & Stats */
+    .detail-header-divider {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 12px;
+    }
+
+    .detail-header-divider .text-end {
+        text-align: left !important;
+    }
+
+    .detail-badge-streak {
+        font-size: 0.88rem;
+    }
+
+    .notebook-wrapper .row > .col-4 {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+
+    .detail-stat-label {
+        font-size: 0.65rem;
+        margin-bottom: 4px;
+        letter-spacing: 0.2px;
+    }
+
+    .stat-longest-streak,
+    .stat-freezes,
+    .stat-status-done,
+    .stat-status-pending {
+        font-size: 1.05rem !important;
+    }
+
+    /* Calendar Grid - Fit all 7 days with zero horizontal scroll */
+    .calendar-section-title {
+        font-size: 1.25rem;
+    }
+
+    .calendar-table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .calendar-table th,
+    .calendar-table td {
+        padding: 4px 2px;
+    }
+
+    .calendar-weekdays th {
+        font-size: 0.72rem;
+        padding-bottom: 8px;
+    }
+
+    .calendar-day-box {
+        width: 100%;
+        max-width: 40px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        border-radius: 6px;
+    }
+
+    .calendar-day-box:hover {
+        transform: none;
+    }
+
+    .calendar-day-box .day-number {
+        font-size: 0.8rem;
+    }
+
+    .calendar-day-box.today-border {
+        outline-offset: -2px;
+    }
+
+    /* Calendar Navigation & Legend */
+    .calendar-nav-divider {
+        gap: 6px;
+    }
+
+    .btn-calendar-nav,
+    .btn-calendar-today {
+        padding: 6px 10px;
+        font-size: 0.75rem;
+        white-space: nowrap;
+    }
+
+    .calendar-legend {
+        gap: 10px 16px !important;
+        font-size: 0.78rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .btn-calendar-nav,
+    .btn-calendar-today {
+        padding: 6px 8px;
+        font-size: 0.7rem;
+    }
+
+    .btn-custom-outline {
+        padding: 0.4rem 0.75rem !important;
+        font-size: 0.85rem;
+    }
+}
